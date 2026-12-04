@@ -1,0 +1,23 @@
+{
+  "title": "VPN",
+  "connectedOne": "%1 verbunden",
+  "connectedMany": {
+    "one": "%1 VPN verbunden",
+    "other": "%1 VPNs verbunden"
+  },
+  "notConnected": "Nicht verbunden",
+  "noProfiles": "Keine VPN-Profile",
+  "noProfilesHelp": "Importieren mit: nmcli connection import type openvpn|wireguard file <Datei>",
+  "nmMissing": "NetworkManager (nmcli) ist nicht verfügbar",
+  "state.activated": "Verbunden",
+  "state.activating": "Verbinde…",
+  "state.deactivating": "Trenne…",
+  "state.deactivated": "Getrennt",
+  "connect": "Verbinden",
+  "disconnect": "Trennen",
+  "failed": "%1: %2",
+  "tooltipOff": "VPN aus",
+  "tooltipOn": "VPN: %1",
+  "state.needsLogin": "Anmeldung nötig",
+  "peers": "%1/%2 Peers"
+}

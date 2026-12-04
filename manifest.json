@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "id": "io.github.premiumburger.vpn",
+  "name": "VPN",
+  "version": "1.0.0",
+  "author": "cevo",
+  "license": "MIT",
+  "description": "Status and on/off switches for every NetworkManager VPN profile (OpenVPN, WireGuard and other VPN plugins).",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "VPN",
+    "description": "Shows whether a VPN is connected and switches NetworkManager VPN profiles on and off.",
+    "category": "Network",
+    "allowMultiple": false,
+    "defaultSection": "right",
+    "defaults": {
+      "refreshIntervalSec": 30,
+      "hideWhenEmpty": false
+    },
+    "schema": [
+      {
+        "key": "refreshIntervalSec",
+        "type": "integer",
+        "label": "Fallback refresh interval (seconds)",
+        "min": 5,
+        "max": 3600,
+        "step": 5,
+        "defaultValue": 30
+      },
+      {
+        "key": "hideWhenEmpty",
+        "type": "boolean",
+        "label": "Hide when no VPN profiles exist",
+        "defaultValue": false
+      }
+    ]
+  }
+}
